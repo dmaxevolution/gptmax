@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-07 12:49:22 WIB",
+  "last_updated": "2026-12-07 23:41:25 WIB",
   "total_scanned": 107,
   "ihsg": {
     "name": "IHSG",
-    "open": 5412.33,
-    "high": 5420.57,
-    "low": 5337.27,
-    "close": 5358.0,
-    "prev_close": 5410.69,
-    "change_pct": -0.97
+    "open": 5424.74,
+    "high": 5440.78,
+    "low": 5382.12,
+    "close": 5410.69,
+    "prev_close": 5413.14,
+    "change_pct": -0.05
   },
   "top_10_entry": [
     {
@@ -3730,7 +3730,7 @@
       "category": "IDX",
       "ema20": 133.01,
       "ema20_status": "sell",
-      "ema50": 134.2,
+      "ema50": 134.15,
       "ema50_status": "strong_sell",
       "rsi": 50.0,
       "rsi_status": "buy",
@@ -3748,9 +3748,9 @@
       "close": 161.0,
       "change_pct": 0.0,
       "category": "IDX",
-      "ema20": 161.29,
+      "ema20": 161.26,
       "ema20_status": "sell",
-      "ema50": 166.89,
+      "ema50": 166.66,
       "ema50_status": "strong_sell",
       "rsi": 50.0,
       "rsi_status": "buy",
