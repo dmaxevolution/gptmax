@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18 09:14:46 WIB",
-  "total_scanned": 107,
+  "last_updated": "2026-12-18 16:06:55 WIB",
+  "total_scanned": 106,
   "ihsg": {
     "name": "IHSG",
     "open": 5094.38,
@@ -3279,26 +3279,6 @@
       "stop_loss": 444.6,
       "take_profit_1": 491.4,
       "take_profit_2": 514.8,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "cl_hit": false
-    },
-    {
-      "ticker": "DEWA",
-      "close": 238.0,
-      "change_pct": 1.71,
-      "category": "IDX",
-      "ema20": 252.56,
-      "ema20_status": "strong_sell",
-      "ema50": 271.64,
-      "ema50_status": "strong_sell",
-      "rsi": 37.5,
-      "rsi_status": "sell",
-      "signal": "STRONG_BEARISH",
-      "power_score": 1,
-      "stop_loss": 226.1,
-      "take_profit_1": 249.9,
-      "take_profit_2": 261.8,
       "tp1_hit": false,
       "tp2_hit": false,
       "cl_hit": false
