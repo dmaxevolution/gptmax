@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25 09:57:51 WIB",
-  "total_scanned": 107,
+  "last_updated": "2026-12-25 17:08:29 WIB",
+  "total_scanned": 106,
   "ihsg": {
     "name": "IHSG",
     "open": 5197.61,
@@ -3839,26 +3839,6 @@
       "stop_loss": 684.0,
       "take_profit_1": 756.0,
       "take_profit_2": 792.0,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "cl_hit": false
-    },
-    {
-      "ticker": "BUMI",
-      "close": 128.0,
-      "change_pct": -0.78,
-      "category": "IDX",
-      "ema20": 133.72,
-      "ema20_status": "strong_sell",
-      "ema50": 139.79,
-      "ema50_status": "strong_sell",
-      "rsi": 26.5,
-      "rsi_status": "strong_sell",
-      "signal": "STRONG_BEARISH",
-      "power_score": 1,
-      "stop_loss": 121.6,
-      "take_profit_1": 134.4,
-      "take_profit_2": 140.8,
       "tp1_hit": false,
       "tp2_hit": false,
       "cl_hit": false
